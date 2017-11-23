@@ -126,7 +126,7 @@
 
     > 1)[HTML模板](http://www.runoob.com/bootstrap/bootstrap-environment-setup.html)
 
-  - jQuery
+  - [jQuery](https://github.com/gushizone/seckill/blob/master/src/main/webapp/resources/script/seckill.js)
 
     > 1)countdown倒计时插件
     >
